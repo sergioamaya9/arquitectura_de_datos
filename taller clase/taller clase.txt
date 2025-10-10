@@ -1,0 +1,6 @@
+se elimina: id_convocatoria , nme_convocatoria,  ano_convo, nme_pais_gr 
+se cambia el tipo de decimal a texto de edad_anos_gr
+se remplaza los valores de no aplica en la tabla nme_prog_colc2_gr por no
+se separa la tabla fcreacion_gr en dos tablas que son mes y año porque dia y hora se repite
+se cambia el tipo de decimal a texto de las tablas año y mes 
+se compara el recuento de grupos por departamentos con el de municipios
